@@ -1,0 +1,14 @@
+{
+    "menu": [
+        {
+            "id": 1,
+            "name": "Chicken Biryani",
+            "price": 400
+        },
+        {
+            "id": 2,
+            "name": "Samosa",
+            "price": 40
+        }
+    ]
+}
